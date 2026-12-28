@@ -27,4 +27,4 @@ Live demo: [Add your deployed URL here after deployment.]
 Add your own desktop and mobile screenshots after running the project.
 
 ## AI assistance
-ChatGPT generated the initial HTML, CSS, JavaScript and documentation, including validation, storage and bonus features. Review, understand, test and customize the code before submission; update this note to reflect your own contributions.
+ChatGPT was used for initial code generation and technical guidance.
